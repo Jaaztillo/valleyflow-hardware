@@ -7,7 +7,7 @@ created_at: "2026-12-28"
 
 # December 28th: Initial Project Setup & BOM Finalization
 
-Replace this text with 3-6 sentences in your my words about what I worked on today (Onshape enclosure CAD, and finalizing the BOM for the enclosure magnets and screws needed, plus the rubber).
+Replace this section with 2-3 sentences in my words about what I worked on today (Onshape enclosure CAD, and finalizing the BOM for the enclosure magnets and screws needed, plus the rubber).
 
 // Add screenshot of final cad model
 
