@@ -1,5 +1,5 @@
 ﻿---
-title: "ValleyFlow V2.1"
+title: "ValleyFlow"
 github: "https://github.com/Jaaztillo/valleyflow-hardware"
 description: "Open-source, sealed 915 MHz LoRa storm-drain flood sensor network and indoor gateway for the Rio Grande Valley."
 created_at: "2026-12-28"
