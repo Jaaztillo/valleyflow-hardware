@@ -7,8 +7,9 @@ created_at: "2026-12-28"
 
 # December 28th: Initial Project Setup & BOM Finalization
 
-Replace this text with 3-6 sentences in your own words about what you worked on today (e.g., KiCad layout tweaks, Onshape enclosure CAD, or firmware/bench testing).
+Replace this text with 3-6 sentences in your my words about what I worked on today (Onshape enclosure CAD, and finalizing the BOM for the enclosure magnets and screws needed, plus the rubber).
 
-![Add a screenshot or bench photo here](images/entry-01.png)
+// Add screenshot of final cad model
 
-**Total time spent: 1.0h**
+// Add final time spent later
+**Total time spent: 0.0h**
