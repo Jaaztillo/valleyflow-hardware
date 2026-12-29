@@ -545,7 +545,7 @@
       "netlist": "",
       "plot": "C:/Users/jaaza/Desktop/ValleyFlow/valleyflow-hardware/node/pcb/gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "NodePCB_V2.1.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
