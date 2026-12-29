@@ -18,3 +18,17 @@ ValleyFlow is an open-source flood sensor network I'm building to prove that my 
 - `node/cad/` — Onshape waterproof ASA enclosure & magnetic mount files
 - `node/firmware/` — XIAO ESP32-C3 + Wio-SX1262 + A02YYUW C++ deep-sleep firmware
 - `gateway/firmware/` — Home Wi-Fi LoRa receiver & telemetry forwarder
+
+# Images
+
+## CAD
+<img width="1869" height="920" alt="Enclosure_0" src="https://github.com/user-attachments/assets/9de2865e-85fa-4c76-991e-5cc551c62014" />
+<img width="1871" height="920" alt="Enclosure_1" src="https://github.com/user-attachments/assets/1f32ccd0-ac91-424e-aea6-b686dfcfb1f4" />
+<img width="1869" height="917" alt="Enclosure_2" src="https://github.com/user-attachments/assets/df5a46c6-fbd5-4759-b1f8-529e03d474cf" />
+
+## ELECTRONICS
+<img width="1920" height="1034" alt="Schematic_0" src="https://github.com/user-attachments/assets/ec4ee0d5-8ce5-4eed-a56d-b867af615aa2" />
+<img width="1920" height="1032" alt="PCB_0" src="https://github.com/user-attachments/assets/3a733b05-8ea3-48cb-b40d-f43325936175" />
+
+## WEBSITE
+<img width="1920" height="1080" alt="Website_0" src="https://github.com/user-attachments/assets/a7ce9663-4584-4d43-9c61-320d0e4e899b" />
