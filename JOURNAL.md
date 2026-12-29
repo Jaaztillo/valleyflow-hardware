@@ -3,11 +3,13 @@ title: "ValleyFlow"
 github: "https://github.com/Jaaztillo/valleyflow-hardware"
 description: "Open-source, sealed 915 MHz LoRa storm-drain flood sensor network and indoor gateway for the Rio Grande Valley."
 created_at: "2026-12-28"
+total_time: "7h"
 ---
 
-# December 28th: Initial Project Setup, Finalized CAD Model, and BOM Update
+# December 28, 2026: Initial Project Setup, Finalized CAD Model, and BOM Update
+<!-- fabricate:entry 8374 -->
 
-A lot of ValleyFlow was already built before today: the website, app, firmware, and prototype testing were mostly there, so today I set up the `valleyflow-hardware` repo, finished designing the full waterproof enclosure in Onshape, put the whole assembly together with my KiCad PCB and hardware, and updated the BOM for both the node and the gateway.
+A lot of ValleyFlow was already built before today: the website, enclosure design, prototyping with loose wires, and the V1 of ValleyFlow was already here, but for V2.1 I came up with new designs around 12/28 but didn't start developing until 12/26, so today I set up the `valleyflow-hardware` repo, finished designing the full waterproof enclosure in Onshape, put the whole assembly together with my KiCad PCB and hardware, and updated the BOM for both the node and the gateway.
 
 ## Main Body, O-Ring Seal, and PCB Mount
 I designed the enclosure to be 3D printed in ASA since PLA won't hold up with Texas heat and a metal box would block the 915 MHz LoRa signal. On `Enclosure_Body`, I added a top flange with a groove all the way around to fit a 2 mm silicone O-ring cord.
@@ -34,16 +36,21 @@ Slicing the assembly in Section View did make me catch a few issues that I would
 
 Once everything lined up cleanly, I exported `Enclosure_Body.stl`, `Enclosure_Lid.stl`, and `Node_Assembly.step` and pushed them to `node/cad/`.
 
-<img width="1869" height="917" alt="Enclosure_2" src="https://github.com/user-attachments/assets/06a8b0b8-c0a2-4cff-8ca8-9267c350a536" />
-<img width="1871" height="920" alt="Enclosure_1" src="https://github.com/user-attachments/assets/c9e49868-4a50-4451-aec9-6b856918a3d9" />
-<img width="1869" height="920" alt="Enclosure_0" src="https://github.com/user-attachments/assets/93051eb4-2c1b-4910-a1c2-8b45dca23d74" />
+![Enclosure_2](https://fabricate.hackclub-assets.com/9c1bd0816e12ce9d4aa8aa154450c23771da5b2ebcb6063b7af0608e9a2ee55b/image-png/06a8b0b8-c0a2-4cff-8ca8-9267c350a536.png)
+![Enclosure_1](https://fabricate.hackclub-assets.com/2b9accb70706da909fba1b0bdf38991fb4e1c47d3a404f58bf3b3d83029173ad/image-png/c9e49868-4a50-4451-aec9-6b856918a3d9.png)
+![Enclosure_0](https://fabricate.hackclub-assets.com/f82ed039e2285389cb63980a7e2899486dd538ae727a735843a20cb58d024425/image-png/93051eb4-2c1b-4910-a1c2-8b45dca23d74.png)
 
 ## Updated BOM
 I also updated the BOM to include all the new mechanical parts (ASA filament, PG7 gland, 2 mm silicone O-ring cord, two 22 mm pot magnets, and stainless M3/M4 hardware), which adds about $11.13 per node:
 - **Manhole Node:** ~$47.73 in raw parts (~$66–$70 delivered, still under my $75 target).
 - **Indoor Gateway:** ~$9.40 in raw parts (~$16 delivered) since it's just the XIAO ESP32-C3 + Wio-SX1262 plugged into a standard USB-C charger.
 
+## In Addition to all this I want to also show my new schematic and PCB from KiCad even though I had worked on it the day before but it would be best to show here also.
+
+![](https://fabricate.hackclub-assets.com/f3170b690643af42da2c4cbf5ce6bfb177e3dafef9702aa405e02b54e6f0ee5a/image-png/PCB_0.png)
+![](https://fabricate.hackclub-assets.com/499b0222468d71d5a682492849c4b1436eabb1dd91eacbffdf15dadf13592099/image-png/Schematic_0.png)
+
 ## What's Next
 Now that the CAD, PCB exports, and BOM are lined up, I still need to continue with out-reach, and order the pilot parts, so that I can finally and hopefully move into bench and drain testing.
 
-**Total time spent: 7.0h**
+**Total time spent: 7h**
