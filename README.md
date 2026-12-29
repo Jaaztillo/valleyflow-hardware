@@ -1,6 +1,6 @@
 # ValleyFlow Hardware (`valleyflow-hardware`)
 
-ValleyFlow is an open-source, ~$75 storm-drain flood sensor network built to prove we aren't limited by our resources or education. By keeping the PCB, enclosure CAD, and firmware open, this project gathers real-time street-level water data for the Rio Grande Valley (RGV) and aims to inspire the next generation—including my sibling aspiring to enter civil engineering—to tackle local flooding and drought.
+ValleyFlow is an open-source flood sensor network I'm building to prove that my community isn't limited by our resources or education. Each battery-powered storm-drain node uses a custom PCB, an ultrasonic sensor, and 915 MHz LoRa inside a sealed 3D-printed enclosure with magnets and rubber so it can connect to manholes and last through the Texas heat and heavy rain. The nodes send live street-level water data to an indoor gateway, which updates a live flood map for the Rio Grande Valley (RGV). I'm keeping the PCB, CAD enclosure, website, and firmware for the drain monitor and gateway all open source to help protect local streets and inspire the next generation in my community.
 
 - **Live Map & Website:** https://valleyflow-rgv.vercel.app
 - **Website Repo:** https://github.com/Jaaztillo/valleyflow-website
