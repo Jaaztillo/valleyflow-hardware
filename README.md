@@ -14,8 +14,8 @@ ValleyFlow is an open-source flood sensor network I'm building to prove that my 
 - **Enclosure:** Custom Onshape 3D-printed ASA waterproof magnetic housing
 
 ## Repository Layout
-- `node/pcb/` — KiCad V2.1 schematic, PCB layout, libraries, and Gerber/drill exports
-- `node/cad/` — Onshape waterproof ASA enclosure & magnetic mount files
+- `node/pcb/` — KiCad V2.1 schematic, PCB layout, libraries, Gerber/drill exports, and PCB .STEP file
+- `node/cad/` — Onshape waterproof ASA enclosure & magnetic mount files (.STL, .STEP)
 - `node/firmware/` — XIAO ESP32-C3 + Wio-SX1262 + A02YYUW C++ deep-sleep firmware
 - `gateway/firmware/` — Home Wi-Fi LoRa receiver & telemetry forwarder
 
