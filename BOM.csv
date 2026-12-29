@@ -1,10 +1,23 @@
-﻿Item,Description,Qty,Unit Cost (USD),Total (USD),Vendor/Link,Notes
-Seeed Studio XIAO ESP32-C3,"Main MCU for 2 sealed manhole nodes + 1 home gateway (includes 2.4 GHz U.FL antenna)",3,5.25,15.75,Seeed Studio / DigiKey,Bottom of stack
-Seeed Wio-SX1262 LoRa (915 MHz),"915 MHz LoRa radio add-on for 2 nodes + 1 gateway (includes U.FL antenna)",3,4.99,14.97,Seeed Studio,Top of stack (SKU 113010003)
-DFRobot A02YYUW Ultrasonic Sensor,"IP67 waterproof 3.3V UART ultrasonic sensor (3 cm blind zone)",2,18.62,37.24,DFRobot / DigiKey,Direct-soldered to PCB pads
-Samsung 25R 18650 Battery (3.7V),"2500mAh Li-ion cell powering each sealed node",2,4.50,9.00,18650 Battery Store,1-2+ year target in deep sleep
-18650 Battery Holder (MPD BK-18650-PC2),"Through-hole PCB-mount 18650 holder (72.90 mm spacing)",2,2.75,5.50,DigiKey / Mouser,Through-hole footprint on V2.1 PCB
-AO3401A P-Channel MOSFET (SOT-23),"High-side 3.3V power gate controlled by D6 (0 uA sensor sleep)",2,0.52,1.04,DigiKey / LCSC,Cuts ultrasonic standby draw
-100 kOhm Pull-Up Resistor,"Pulls AO3401A gate HIGH during deep sleep",2,0.10,0.20,DigiKey / LCSC,0805 or through-hole
-Custom 2-Layer PCB (81.5 x 49.0 mm),"FR-4 1.6mm green HASL prototype boards (5 pcs)",1,2.00,2.00,JLCPCB,Excludes shipping (~$2-$5)
-ASA Enclosure + Magnets + Rubber Gaskets,"3D-printed weatherproof manhole housing and mounting hardware",2,10.00,20.00,Local / Amazon,Update with exact cart links
+Item,Category,Qty,Unit_Cost_USD,Total_Cost_USD,Supplier,Link,Notes
+Seeed Studio XIAO ESP32-C3 (113991054),Electronics,3,4.41,13.23,Seeed Studio,https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html,2x Nodes + 1x Gateway (includes 2.4 GHz antenna)
+Seeed Wio-SX1262 LoRa 915 MHz (1597-113010003-ND),Electronics,3,4.99,14.97,DigiKey,https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/113010003/26553860,2x Nodes + 1x Gateway (includes 915 MHz U.FL antenna)
+DFRobot A02YYUW Waterproof Ultrasonic Sensor (1738-SEN0311-ND),Electronics,2,18.62,37.24,DigiKey,https://www.digikey.com/en/products/detail/dfrobot/SEN0311/11202577,1x per Node (IP67 3.3V UART)
+Samsung 25R 18650 Li-ion Battery 3.7V (INR18650-25R),Electronics,2,4.50,9.00,Mach 1 Lithium,https://mach1lithium.com/products/samsung-25r-18650-2500mah-20a-battery-inr18650-25,1x per Node (2500 mAh cell)
+MPD 18650 PCB Battery Holder (BK-18650-PC2),Electronics,2,2.75,5.50,DigiKey,https://www.digikey.com/en/products/detail/mpd-memory-protection-devices/BK-18650-PC2/2079908,1x per Node (72.90 mm through-hole)
+AO3401A P-Channel MOSFET SOT-23 (785-1001-1-ND),Electronics,2,0.52,1.04,DigiKey,https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3401A/1855773,1x per Node (high-side sensor power gate)
+100 kOhm 1/8W Pull-Up Resistor 100-Pack (CF18JT100KCT-ND),Electronics,1,1.47,1.47,DigiKey,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF18JT100K/1741564,1x per Node (minimum bulk pack)
+Sullins 7-Pin 2.54 mm Female Header (PPPC071LFBN-RC),PCB,4,0.55,2.20,DigiKey,https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC071LFBN-RC/810179,2x per Node (XIAO/LoRa stack sockets)
+Custom 2-Layer FR4 PCB NodePCB_V2.1 (5-Pack MOQ),PCB,1,2.00,2.00,JLCPCB,https://cart.jlcpcb.com/quote,Custom 81.5 x 49.0 mm Gerber upload from node/pcb/gerbers/
+Polymaker ASA Filament 1.75 mm Black (~95 g per enclosure),Enclosure,2,2.47,4.94,Polymaker,https://shop.polymaker.com/products/asa,Pro-rated from $25.99 1 kg spool (Enclosure_Body + Enclosure_Lid)
+PG7 Waterproof Cable Gland IP68 (PG0705GY),Sealing,2,0.54,1.08,Ferrules Direct,https://www.ferrulesdirect.com/products/pg0705gy,1x per Node (fits 3-6.5 mm cable; free delivery)
+2.0 mm Silicone O-Ring Cord Stock 70A (10 ft),Sealing,1,7.28,7.28,RobotShop,https://www.robotshop.com/products/2mm-silicone-o-ring-cord-stock-10ft,Cut and glued to ~350 mm loop per Node
+22 x 6 mm Rubber-Coated Neodymium Pot Magnet (M4 Male Stud),Mounting,4,2.45,9.80,Magnet4Sale,https://www.magnet4sale.com/rubber-coated-neodymium-pot-magnet-w-threaded-rod-waterproof-spark-free-pot-magnet/,2x per Node (select 22x6 mm M4 male stud option)
+M3 Stainless Screws (6/8/16 mm) and M3 Hex Nuts,Fasteners,1,8.00,8.00,local store,local store,12x M3x16mm + 12x M3 nuts + 4x M3x6mm + 4x M3x8mm for 2 Nodes
+M4 Stainless Nylon Insert Locknuts (Pack),Fasteners,1,1.95,1.95,local store,local store,4x M4 locknuts for external bottom magnet tabs
+5V USB-C Wall Charger and Cable,Power,1,8.00,0.00,already own,already own,Indoor Gateway power ($8.00 retail value for reproducibility; already own)
+DigiKey Shipping and Import Tariffs,Shipping,1,21.85,21.85,DigiKey,,$8.49 FedEx shipping + $13.36 estimated tariffs
+Seeed Studio Shipping (Duty Included),Shipping,1,8.55,8.55,Seeed Studio,,Checkout shipping for 3x XIAO ESP32-C3
+JLCPCB Shipping (Est.),Shipping,1,8.00,8.00,JLCPCB,,Estimated standard shipping for 5-pack PCB
+Magnet4Sale Shipping,Shipping,1,8.80,8.80,Magnet4Sale,,Standard US shipping for 4x pot magnets
+RobotShop Shipping (Est.),Shipping,1,5.20,5.20,RobotShop,,Estimated standard shipping for O-ring cord
+Total,,,,172.10,,,2 Nodes + 1 Gateway pilot including shipping (excludes $8.00 already-owned charger)
