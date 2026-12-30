@@ -57,14 +57,14 @@ Now that the CAD, PCB exports, and BOM are lined up, I still need to continue wi
 
 # December 29, 2026: Updated Website and Sent Emails
 
-## Updated Website
+## Updated Website With Live Storm Radar
 I updated the website to contain a live storm radar + storm legend on the map via NEXRAD and auto-refreshing overlays for residents to see.
 
 There was a problem that I ran into though, where Next.js 16 threw a prerender error due to Date.now() running on initial load for the radar refresh timer, but no problem because I fixed it by moving it into a useEffect.
 
 <img width="1920" height="1080" alt="Website_Radar" src="https://github.com/user-attachments/assets/5bfe5aa1-6b55-4ea5-aae7-58b0612a1ac6" />
 
-## Sent Emails
+## Sent Emails For Approval
 I also sent an email to the public works team of my city, to ask for permission to actually use drains in my neighborhood to deploy my first 2 nodes and gateway once finished.
 
 <img width="1920" height="1080" alt="Approval_Email" src="https://github.com/user-attachments/assets/0e236aae-69ee-4fd7-b63b-6fc9b92d8092" />
